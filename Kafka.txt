@@ -1,3 +1,5 @@
+Commands to run Kafka:
+
 /Users/apurvaraut/Downloads/kafka_2.12-3.5.0/bin/zookeeper-server-start.sh /Users/apurvaraut/Downloads/kafka_2.12-3.5.0/config/zookeeper.properties
 
 /Users/apurvaraut/Downloads/kafka_2.12-3.5.0/bin/kafka-server-start.sh /Users/apurvaraut/Downloads/kafka_2.12-3.5.0/config/server.properties
